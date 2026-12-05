@@ -235,15 +235,7 @@ This laboratory is intended strictly for education purposes only.
 
 -----
 
-# 👤 Author
-
-**Rukayat Sodiq**\
-Cybersecurity Professional B084
-
-LinkedIn: https://www.linkedin.com/in/alaorukayatifeoluwa/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BQjIgLs0cRzqPZJGq2HJKuQ%3D%3D
 
 -----
 
-## 📌 Project Information
 
-**Program Name:** Cybersecurity at Networkwalks | **Week:** 01 | **Project:** Cybersecurity & Pentesting Lab Setup | **Repository:** GitHub
